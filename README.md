@@ -1,3 +1,5 @@
+<p align="center"><b>Tiếng Việt</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="media/RUNEBLOCK_keyart_1920x1080.png" alt="RUNEBLOCK – Tháp Phù Văn" width="100%">
 </p>
