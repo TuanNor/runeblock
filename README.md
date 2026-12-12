@@ -42,7 +42,13 @@ Leo qua **7 hồi** của tòa tháp với bản đồ rẽ nhánh, cửa hàng,
 3. **Mỗi lượt leo là một bản build khác.** Ấn Nguyên Tố, bảo vật và quái có điểm yếu, kháng, giáp riêng buộc người chơi thích nghi.
 4. **Kỹ năng được đền đáp.** Cân bằng được kiểm chứng bằng bot mô phỏng hàng trăm lượt leo.
 
-Tài liệu thiết kế đầy đủ: [docs/GDD_Runeblock.md](docs/GDD_Runeblock.md)
+## Tài liệu thiết kế
+
+| Tài liệu | Đọc | PDF |
+|---|---|---|
+| Game Pitch | [Pitch_RUNEBLOCK.md](docs/Pitch_RUNEBLOCK.md) | [PDF](docs/Pitch_RUNEBLOCK.pdf) |
+| GDD (bản portfolio) | [GDD_RUNEBLOCK_portfolio.md](docs/GDD_RUNEBLOCK_portfolio.md) | [PDF](docs/GDD_RUNEBLOCK_portfolio.pdf) |
+| GDD đầy đủ (v0.9 → v0.14) | [GDD_Runeblock.md](docs/GDD_Runeblock.md) | — |
 
 ## Cách chạy
 
